@@ -36,7 +36,7 @@ export default function MenuPage() {
         className="border-b border-[var(--color-muted)]/20 bg-surface/50 pb-4 pt-28"
       >
         <div className="mx-auto max-w-7xl px-4 md:px-6">
-          <h1 className="font-display text-4xl font-semibold text-ivory md:text-5xl">
+          <h1 className="section-heading font-display text-4xl tracking-wide text-ivory md:text-5xl">
             {t("nav_menu")}
           </h1>
           <div className="mt-6 flex flex-wrap gap-2">

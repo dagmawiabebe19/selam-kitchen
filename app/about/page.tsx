@@ -61,7 +61,7 @@ export default function AboutPage() {
         />
         <div className="absolute inset-0 bg-background/70" />
         <div className="absolute inset-0 flex items-center justify-center">
-          <h1 className="font-display text-4xl font-semibold text-ivory md:text-5xl lg:text-6xl">
+          <h1 className="section-heading font-display text-4xl tracking-wide text-ivory md:text-5xl lg:text-6xl">
             {t("about_hero")}
           </h1>
         </div>
@@ -85,10 +85,10 @@ export default function AboutPage() {
             />
           </div>
           <div>
-            <h2 className="font-display text-3xl font-semibold text-amber">
+            <h2 className="section-heading font-display text-3xl tracking-wide text-amber">
               {t("owner_name")}
             </h2>
-            <p className="mt-6 font-body leading-relaxed text-muted">
+            <p className="mt-6 font-body leading-relaxed text-ivory/90">
               {t("owner_bio")}
             </p>
           </div>
@@ -115,10 +115,10 @@ export default function AboutPage() {
               className="rounded-lg border border-[var(--color-muted)]/20 bg-surface p-6"
             >
               <div className="text-amber">{v.icon}</div>
-              <h3 className="mt-4 font-display text-xl font-semibold text-ivory">
+              <h3 className="mt-4 font-display text-xl font-bold tracking-wide text-ivory">
                 {t(v.keyTitle)}
               </h3>
-              <p className="mt-2 font-body text-sm leading-relaxed text-muted">
+              <p className="mt-2 font-body text-sm leading-relaxed text-ivory/90">
                 {t(v.keyDesc)}
               </p>
             </motion.div>
@@ -137,14 +137,14 @@ export default function AboutPage() {
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="mx-auto max-w-7xl px-4 py-16 md:px-6 lg:py-24"
       >
-        <h2 className="font-display text-2xl font-semibold text-ivory">
+        <h2 className="section-heading font-display text-2xl tracking-wide text-ivory">
           Press & Recognition
         </h2>
         <div className="mt-8 space-y-6">
           {pressQuotes.map((key) => (
             <blockquote
               key={key}
-              className="border-l-2 border-amber/60 pl-6 font-display italic text-muted"
+              className="border-l-2 border-amber/60 pl-6 font-display italic text-ivory/85"
             >
               &ldquo;{t(key)}&rdquo;
             </blockquote>

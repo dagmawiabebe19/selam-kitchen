@@ -2,7 +2,6 @@
 
 import Link from "next/link";
 import { useLanguage } from "@/context/LanguageContext";
-import { motion } from "framer-motion";
 
 const footerLinks = [
   { href: "/menu", key: "nav_menu" as const },
@@ -25,7 +24,7 @@ export function Footer() {
             >
               Selam Kitchen
             </Link>
-            <p className="mt-2 font-body text-sm text-muted">
+            <p className="mt-2 font-body text-sm text-ivory/90">
               {t("hero_subtitle")}
             </p>
           </div>
@@ -33,13 +32,13 @@ export function Footer() {
             <p className="font-display text-sm font-semibold text-amber">
               {t("hours_location")}
             </p>
-            <p className="font-body text-sm text-muted">
+            <p className="font-body text-sm text-ivory/90">
               2847 18th St NW, Washington DC 20009
             </p>
-            <p className="font-body text-sm text-muted">
+            <p className="font-body text-sm text-ivory/90">
               Mon–Thu 11am–10pm | Fri–Sat 11am–11pm | Sun 12pm–9pm
             </p>
-            <p className="font-body text-sm text-muted">(202) 555-0147</p>
+            <p className="font-body text-sm text-ivory/90">(202) 555-0147</p>
             <a
               href="mailto:hello@selamkitchen.com"
               className="font-body text-sm text-amber hover:underline"
@@ -52,7 +51,7 @@ export function Footer() {
               <Link
                 key={href}
                 href={href}
-                className="font-body text-sm text-muted transition-colors hover:text-ivory"
+                className="font-body text-sm text-ivory/90 transition-colors hover:text-ivory"
               >
                 {t(key)}
               </Link>
@@ -60,7 +59,7 @@ export function Footer() {
           </nav>
         </div>
         <div className="mt-10 border-t border-[var(--color-muted)]/20 pt-6">
-          <p className="font-body text-center text-xs text-muted">
+          <p className="font-body text-center text-xs text-ivory/80">
             © {new Date().getFullYear()} Selam Kitchen. Washington DC.
           </p>
         </div>

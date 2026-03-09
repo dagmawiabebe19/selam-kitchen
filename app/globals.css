@@ -12,14 +12,23 @@
   --color-muted: #9A8A6A;
 }
 
+/* ~10% larger base for readability */
 html {
   scroll-behavior: smooth;
+  font-size: 110%;
 }
 
 body {
   background-color: var(--color-background);
   color: var(--color-ivory);
   font-family: var(--font-dm-sans), sans-serif;
+}
+
+/* Section headings: bolder, more letter-spacing, contrast-safe */
+.section-heading {
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--color-ivory);
 }
 
 /* Grain / noise overlay — subtle woven habesha feel */

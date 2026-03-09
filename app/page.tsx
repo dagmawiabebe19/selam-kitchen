@@ -30,10 +30,10 @@ export default function HomePage() {
       >
         <div className="grid gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
-            <h2 className="font-display text-3xl font-semibold text-amber md:text-4xl">
+            <h2 className="section-heading font-display text-3xl tracking-wide text-amber md:text-4xl">
               {t("our_story")}
             </h2>
-            <p className="mt-6 font-body leading-relaxed text-muted">
+            <p className="mt-6 font-body leading-relaxed text-ivory/90">
               {t("story_copy")}
             </p>
           </div>
@@ -58,8 +58,8 @@ export default function HomePage() {
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="mx-auto max-w-7xl px-4 py-16 md:px-6 lg:py-24"
       >
-        <h2 className="font-display text-3xl font-semibold text-ivory md:text-4xl">
-          {t("featured_dishes")}
+<h2 className="section-heading font-display text-3xl tracking-wide text-ivory md:text-4xl">
+        {t("featured_dishes")}
         </h2>
         <div className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
           {featured.map((item, i) => (
@@ -118,25 +118,25 @@ export default function HomePage() {
         transition={{ duration: 0.5, ease: "easeOut" }}
         className="mx-auto max-w-7xl px-4 py-16 md:px-6 lg:py-24"
       >
-        <h2 className="font-display text-3xl font-semibold text-ivory md:text-4xl">
-          {t("hours_location")}
+<h2 className="section-heading font-display text-3xl tracking-wide text-ivory md:text-4xl">
+        {t("hours_location")}
         </h2>
         <div className="mt-10 grid gap-10 lg:grid-cols-2">
           <div className="rounded-lg border border-[var(--color-muted)]/20 bg-surface p-6">
-            <h3 className="font-display text-lg font-semibold text-amber">
+            <h3 className="font-display text-lg font-bold tracking-wide text-amber">
               Hours
             </h3>
-            <p className="mt-2 font-body text-muted">
+            <p className="mt-2 font-body text-ivory/90">
               Mon–Thu 11am–10pm
               <br />
               Fri–Sat 11am–11pm
               <br />
               Sun 12pm–9pm
             </p>
-            <h3 className="mt-6 font-display text-lg font-semibold text-amber">
+            <h3 className="mt-6 font-display text-lg font-bold tracking-wide text-amber">
               Address
             </h3>
-            <p className="mt-2 font-body text-muted">
+            <p className="mt-2 font-body text-ivory/90">
               2847 18th St NW
               <br />
               Washington DC 20009

@@ -64,14 +64,18 @@ export function HeroSection() {
           />
         </div>
         <div
-          className="absolute inset-0 bg-gradient-to-b from-background/80 via-background/60 to-background"
+          className="absolute inset-0"
+          style={{
+            background: "linear-gradient(to bottom, rgba(13,9,5,0.5) 0%, rgba(13,9,5,0.7) 50%, rgba(13,9,5,0.85) 100%)",
+          }}
           aria-hidden
         />
       </div>
 
-      <div className="relative z-10 mx-auto max-w-4xl px-4 text-center">
+      <div className="relative z-10 mx-auto max-w-4xl px-4 py-24 text-center sm:py-32">
         <motion.h1
-          className="font-display text-5xl font-bold tracking-tight text-ivory md:text-7xl lg:text-8xl"
+          className="font-display text-6xl font-bold tracking-tight text-white md:text-8xl lg:text-9xl"
+          style={{ textShadow: "0 2px 20px rgba(0,0,0,0.5)" }}
           initial="hidden"
           animate="visible"
           variants={heroTitleVariants}
@@ -92,7 +96,8 @@ export function HeroSection() {
         </motion.h1>
 
         <motion.p
-          className="mt-6 font-display text-xl text-amber md:text-2xl"
+          className="mt-8 font-display text-2xl text-[#F5EDD6] md:text-3xl"
+          style={{ textShadow: "0 2px 20px rgba(0,0,0,0.5)" }}
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.5 + titleWords.length * 0.15, duration: 0.5, ease: "easeOut" }}
@@ -101,7 +106,7 @@ export function HeroSection() {
         </motion.p>
 
         <motion.div
-          className="mt-10 flex flex-wrap items-center justify-center gap-4"
+          className="mt-12 flex flex-wrap items-center justify-center gap-5"
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{
@@ -112,13 +117,13 @@ export function HeroSection() {
         >
           <Link
             href="/menu"
-            className="rounded-md bg-terracotta px-8 py-3 font-body text-sm font-medium text-ivory transition-colors hover:bg-terracotta/90"
+            className="rounded-full bg-[#C4622D] px-8 py-4 font-body text-base font-medium text-white transition-colors hover:bg-[#b85526]"
           >
             {t("hero_cta_menu")}
           </Link>
           <Link
             href="/order"
-            className="rounded-md border border-amber/60 bg-amber/10 px-8 py-3 font-body text-sm font-medium text-amber transition-colors hover:bg-amber/20"
+            className="rounded-full border-2 border-[#E8C87A] bg-transparent px-8 py-4 font-body text-base font-medium text-[#E8C87A] transition-colors hover:bg-[#E8C87A] hover:text-[#0D0905]"
           >
             {t("hero_cta_order")}
           </Link>

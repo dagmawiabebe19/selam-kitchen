@@ -34,18 +34,19 @@ export function Navbar() {
     <>
       <motion.header
         initial={{ y: -20, opacity: 0 }}
-        animate={{
-          y: 0,
-          opacity: 1,
-          backgroundColor: scrolled ? "rgba(13, 9, 5, 0.95)" : "transparent",
-        }}
+        animate={{ y: 0, opacity: 1 }}
         transition={{ duration: 0.3, ease: "easeOut" }}
         className="fixed left-0 right-0 top-0 z-50 border-b border-[var(--color-muted)]/10"
+        style={{
+          backgroundColor: "rgba(13, 9, 5, 0.85)",
+          backdropFilter: "blur(12px)",
+          WebkitBackdropFilter: "blur(12px)",
+        }}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-4 md:px-6">
           <Link
             href="/"
-            className="font-display text-2xl font-semibold text-ivory md:text-3xl"
+            className="font-display text-3xl font-semibold text-[#F5EDD6] md:text-4xl"
           >
             Selam Kitchen
           </Link>
@@ -55,10 +56,8 @@ export function Navbar() {
               <Link
                 key={href}
                 href={href}
-                className={`font-body text-sm font-medium transition-colors ${
-                  pathname === href
-                    ? "text-amber"
-                    : "text-muted hover:text-ivory"
+                className={`nav-link relative font-body text-base font-medium text-[#F5EDD6] after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-0 after:bg-[#E8C87A] after:transition-all after:duration-200 after:content-[''] hover:after:w-full ${
+                  pathname === href ? "after:w-full after:bg-[#E8C87A]" : ""
                 }`}
               >
                 {t(key)}
@@ -68,7 +67,7 @@ export function Navbar() {
             <button
               type="button"
               onClick={() => setCartOpen(true)}
-              className="relative rounded-md border border-[var(--color-muted)]/40 bg-surface/60 px-4 py-2 text-sm font-medium text-ivory transition-colors hover:bg-surface"
+              className="relative rounded-md border border-[var(--color-muted)]/40 bg-surface/60 px-4 py-2 text-base font-medium text-[#F5EDD6] transition-colors hover:bg-surface"
             >
               {t("your_order")}
               {totalItems > 0 && (
@@ -138,8 +137,8 @@ export function Navbar() {
                     key={href}
                     href={href}
                     onClick={() => setMobileOpen(false)}
-                    className={`py-2 font-body text-sm ${
-                      pathname === href ? "text-amber" : "text-muted"
+                    className={`py-2 font-body text-base ${
+                      pathname === href ? "text-amber" : "text-[#F5EDD6]"
                     }`}
                   >
                     {t(key)}

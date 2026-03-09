@@ -25,25 +25,25 @@ export default function ContactPage() {
       transition={{ duration: 0.3, ease: "easeOut" }}
       className="mx-auto max-w-6xl px-4 py-28 md:px-6"
     >
-      <h1 className="font-display text-4xl font-semibold text-ivory md:text-5xl">
+      <h1 className="section-heading font-display text-4xl tracking-wide text-ivory md:text-5xl">
         {t("get_in_touch")}
       </h1>
 
       <div className="mt-10 grid gap-12 lg:grid-cols-2">
         <div>
-          <h2 className="font-display text-xl font-semibold text-amber">
+          <h2 className="font-display text-xl font-bold tracking-wide text-amber">
             {t("address_label")}
           </h2>
-          <p className="mt-2 font-body text-muted">
+          <p className="mt-2 font-body text-ivory/90">
             2847 18th St NW
             <br />
             Washington DC 20009
           </p>
-          <h2 className="mt-6 font-display text-xl font-semibold text-amber">
+          <h2 className="mt-6 font-display text-xl font-bold tracking-wide text-amber">
             {t("phone_label")}
           </h2>
-          <p className="mt-2 font-body text-muted">(202) 555-0147</p>
-          <h2 className="mt-6 font-display text-xl font-semibold text-amber">
+          <p className="mt-2 font-body text-ivory/90">(202) 555-0147</p>
+          <h2 className="mt-6 font-display text-xl font-bold tracking-wide text-amber">
             {t("email_label")}
           </h2>
           <a
@@ -52,10 +52,10 @@ export default function ContactPage() {
           >
             hello@selamkitchen.com
           </a>
-          <h2 className="mt-6 font-display text-xl font-semibold text-amber">
+          <h2 className="mt-6 font-display text-xl font-bold tracking-wide text-amber">
             {t("hours_label")}
           </h2>
-          <p className="mt-2 font-body text-muted">
+          <p className="mt-2 font-body text-ivory/90">
             Mon–Thu 11am–10pm
             <br />
             Fri–Sat 11am–11pm

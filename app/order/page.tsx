@@ -43,7 +43,7 @@ export default function OrderPage() {
       transition={{ duration: 0.3, ease: "easeOut" }}
       className="mx-auto max-w-6xl px-4 py-28 md:px-6"
     >
-      <h1 className="font-display text-4xl font-semibold text-ivory md:text-5xl">
+      <h1 className="section-heading font-display text-4xl tracking-wide text-ivory md:text-5xl">
         {t("your_order")}
       </h1>
 
