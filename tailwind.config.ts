@@ -9,13 +9,11 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--color-background)",
-        surface: "var(--color-surface)",
-        terracotta: "var(--color-terracotta)",
-        amber: "var(--color-amber)",
-        "gold-accent": "var(--color-gold-accent)",
-        ivory: "var(--color-ivory)",
-        muted: "var(--color-muted)",
+        background: "var(--bg)",
+        surface: "var(--surface)",
+        gold: "var(--gold)",
+        "page-text": "var(--text)",
+        muted: "var(--muted)",
       },
       fontFamily: {
         display: ["var(--font-cormorant)", "serif"],

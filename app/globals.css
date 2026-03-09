@@ -3,79 +3,30 @@
 @tailwind utilities;
 
 :root {
-  --color-background: #0D0905;
-  --color-surface: #1A1108;
-  --color-terracotta: #C4622D;
-  --color-amber: #D4A853;
-  --color-gold-accent: #E8C87A;
-  --color-ivory: #F5EDD6;
-  --color-muted: #9A8A6A;
+  --bg: #0D0907;
+  --surface: #1A1008;
+  --gold: #C9A84C;
+  --text: #F5EFE6;
+  --muted: #9A8778;
 }
 
-/* ~10% larger base for readability */
 html {
   scroll-behavior: smooth;
-  font-size: 110%;
 }
 
 body {
-  background-color: var(--color-background);
-  color: var(--color-ivory);
+  background-color: var(--bg);
+  color: var(--text);
   font-family: var(--font-dm-sans), sans-serif;
 }
 
-/* Section headings: bolder, more letter-spacing, contrast-safe */
-.section-heading {
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  color: var(--color-ivory);
-}
-
-/* Grain / noise overlay — subtle woven habesha feel */
+/* Subtle grain texture overlay */
 body::before {
   content: "";
   position: fixed;
   inset: 0;
   pointer-events: none;
   z-index: 9999;
-  opacity: 0.04;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
-}
-
-/* Ethiopian cross / pattern divider (CSS-only) */
-.divider-pattern {
-  height: 24px;
-  background: repeating-linear-gradient(
-    90deg,
-    var(--color-amber) 0,
-    var(--color-amber) 2px,
-    transparent 2px,
-    transparent 8px
-  );
-  opacity: 0.4;
-}
-
-.divider-cross {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  padding: 1.5rem 0;
-}
-
-.divider-cross::before,
-.divider-cross::after {
-  content: "";
-  flex: 1;
-  height: 1px;
-  background: linear-gradient(90deg, transparent, var(--color-amber), transparent);
-  opacity: 0.5;
-}
-
-.divider-cross .cross {
-  width: 8px;
-  height: 8px;
-  background: var(--color-terracotta);
-  transform: rotate(45deg);
-  opacity: 0.7;
+  opacity: 0.035;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
